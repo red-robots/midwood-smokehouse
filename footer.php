@@ -16,13 +16,13 @@
 					<span class="social-info">
 						<span class="followus">Follow Us</span>
 						<?php if ($facebook) { ?>
-						<a href="<?php echo $facebook ?>" target="_blank"><i class="fab fa-facebook-square"></i><span class="sr-only">Facebook</span></a>
+						<a href="<?php echo $facebook ?>" target="_blank" rel="noopener" aria-label="Midwood Smokehouse on Facebook (opens in a new tab)"><i class="fab fa-facebook-square" aria-hidden="true"></i></a>
 						<?php } ?>
 						<?php if ($instagram) { ?>
-						<a href="<?php echo $instagram ?>" target="_blank"><i class="fab fa-instagram"></i><span class="sr-only">Instagram</span></a>
+						<a href="<?php echo $instagram ?>" target="_blank" rel="noopener" aria-label="Midwood Smokehouse on Instagram (opens in a new tab)"><i class="fab fa-instagram" aria-hidden="true"></i></a>
 						<?php } ?>
 						<?php if ($twitter) { ?>
-						<a href="<?php echo $twitter ?>" target="_blank"><i class="fab fa-twitter-square"></i><span class="sr-only">Twitter</span></a>
+						<a href="<?php echo $twitter ?>" target="_blank" rel="noopener" aria-label="Midwood Smokehouse on X (Twitter) (opens in a new tab)"><i class="fab fa-twitter-square" aria-hidden="true"></i></a>
 						<?php } ?>
 					</span>
 					<img class="bg" src="<?php echo get_bloginfo("template_url") ?>/images/social-bg.png" alt="" aria-hidden="true" />
@@ -45,7 +45,7 @@
 							?>
 							<div class="info">
 								<?php if ($attachment_link) { ?>
-									<a href="<?php echo $attachment_link ?>" target="_blank"><img src="<?php echo $p['url'] ?>" alt="<?php echo $p['title'] ?>" /></a>
+									<a href="<?php echo $attachment_link ?>" target="_blank" rel="noopener"><img src="<?php echo $p['url'] ?>" alt="<?php echo esc_attr( $p['title'] ) ?>" /><span class="screen-reader-text new-tab-note"> (opens in a new tab)</span></a>
 								<?php } else { ?>
 									<img src="<?php echo $p['url'] ?>" alt="<?php echo $p['title'] ?>" />
 								<?php } ?>
@@ -55,7 +55,7 @@
 					</div>
 					<?php } ?>
 				</div>
-				<div class="siteby">Designed by <a href="https://bellaworksweb.com" target="_blank">BW</a></div>
+				<div class="siteby">Designed by <a href="https://bellaworksweb.com" target="_blank" rel="noopener">BW<span class="screen-reader-text new-tab-note"> (opens in a new tab)</span></a></div>
 			</div>
 		</div><!-- wrapper -->
 		<div class="bottom"></div>
