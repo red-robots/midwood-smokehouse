@@ -7,6 +7,8 @@ get_header(); ?>
 <div id="primary" class="full-content-area clear menus-content">
 	<main id="main" class="site-main" role="main">
 		<?php while ( have_posts() ) : the_post(); ?>
+			<?php // Accessibility: no visible title here (the banner is an image), so add a hidden <h1>. ?>
+			<h1 class="screen-reader-text"><?php the_title(); ?></h1>
 
 			<?php  
 			if( $menus_links = get_field("menus_links") ) { ?>

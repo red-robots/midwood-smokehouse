@@ -2,10 +2,12 @@
 get_header(); 
 ?>
 <main id="main" class="site-main clear" role="main">
+	<?php // Accessibility: the page needs an <h1>; the banner is an image, so add a hidden one. ?>
+	<h1 class="screen-reader-text"><?php bloginfo( 'name' ); ?></h1>
 	<?php while ( have_posts() ) : the_post(); ?>
 	<div class="locations-section wrapper">
 		<div class="innerpad clear">
-			<h3 class="row-title text-center">Locations</h3>
+			<h3 class="row-title text-center" aria-level="2">Locations</h3>
 			<?php  
 			$locations = get_field('locations');
 			if($locations) { ?>
@@ -59,7 +61,7 @@ get_header();
   	<div class="order-online-section clear">
   		<div class="wrapper">
   			<?php if ($order_title) { ?>
-  			<h3 class="fork-title row-title text-center"><span><?php echo $order_title; ?></span></h3>
+  			<h3 class="fork-title row-title text-center" aria-level="2"><span><?php echo $order_title; ?></span></h3>
   			<?php } ?>
 
   			<div class="ribbon clear">

@@ -37,7 +37,7 @@ get_header(); ?>
 				<div class="details text-center">
 					<div class="inside">
 						<div class="address-info">
-							<h3 class="name"><?php echo $name ?></h3>
+							<h3 class="name" aria-level="2"><?php echo $name ?></h3>
 							<?php if ($address1) { ?>
 							<div class="address add1"><?php echo $address1 ?></div>	
 							<?php } ?>
